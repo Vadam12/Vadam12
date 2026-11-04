@@ -1,18 +1,13 @@
 ### Привет, я Вадим 👋
 
-**ML Engineer | Python | PyTorch | TensorFlow | AI Automation**
+Разрабатываю инструменты для автоматизации контентных процессов и веб-проекты.
 
-Строю AI-решения: от обучения моделей до полной автоматизации бизнес-процессов.
+## Избранные проекты
 
----
+- [YouTube Shorts Pipeline](https://github.com/Vadam12/youtube-shorts-pipeline) — Python-пайплайн для нарезки видео, транскрипции, генерации текстовых материалов и озвучки.
+- [Event Agency Sochi](https://github.com/Vadam12/event-agency-sochi) — сайт event-агентства на React и TypeScript.
+- [Event Planning Sochi](https://github.com/Vadam12/event-planning-sochi) — сайт о планировании мероприятий в Сочи на React и TypeScript.
 
-🛠 **Стек:** Python · PyTorch · TensorFlow · n8n · DeepSeek · OpenAI · D-ID · React
+**Технологии:** Python · TypeScript · React · Vite · FFmpeg · Whisper · DeepSeek API · Microsoft Edge TTS
 
-🚀 **Проекты:**
-- **AI Content Pipeline** — авто-генератор вирусного контента (Python + n8n + D-ID)
-- **Pain Signal Detector** — анализ болей аудитории через Google Trends + LLM
-- **Token Dashboard** — real-time мониторинг API-расходов
-
-🎯 **Цель:** ML-фриланс → $2,000/мес
-
-📫 [github.com/Vadam12](https://github.com/Vadam12)
+[GitHub](https://github.com/Vadam12)
